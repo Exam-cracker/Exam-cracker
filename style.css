@@ -1,0 +1,281 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+}
+
+.timer {
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    color: #dc2626;
+    margin-bottom: 20px;
+}
+
+.question-number {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+#question {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f1f5f9;
+    border: 1px solid #ccc;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: left;
+    color: #222;
+}
+
+.option:hover {
+    background-color: #dbeafe;
+}
+
+.option.selected {
+    background-color: #bfdbfe;
+    border: 2px solid #1e3a8a;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+#previousBtn {
+    background-color: #64748b;
+}
+
+#previousBtn:hover {
+    background-color: #475569;
+}
+
+#submitBtn {
+    display: block;
+    margin: 25px auto 0;
+    background-color: #15803d;
+}
+
+#submitBtn:hover {
+    background-color: #166534;
+}
+
+#result {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+.navigation-panel {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8fafc;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.navigation-panel h3 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+#questionButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.question-btn {
+    width: 45px;
+    height: 40px;
+    padding: 0;
+    background-color: white;
+    color: #222;
+    border: 1px solid #999;
+}
+
+.question-btn:hover {
+    background-color: #dbeafe;
+}
+
+.question-btn.answered {
+    background-color: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.question-btn.current {
+    border: 3px solid #1e3a8a;
+}
+
+.legend {
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.instructions {
+    text-align: left;
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.instructions p {
+    font-size: 16px;
+    color: #333;
+    margin: 12px 0;
+}
+
+.start-button {
+    display: block;
+    margin: 30px auto 0;
+    background-color: #15803d;
+    font-size: 18px;
+    padding: 14px 35px;
+}
+
+.start-button:hover {
+    background-color: #166534;
+}
+
+/* Result Card Design */
+
+.result-box {
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.result-box h2 {
+    color: #15803d;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.result-box p {
+    font-size: 18px;
+    color: #333;
+    margin: 12px 0;
+}
+.pass {
+    color: green;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.fail {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+.result-box button {
+    background-color: #15803d;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.result-box button:hover {
+    background-color: #166534;
+}
+
+/* Answer Review Design */
+
+.review-item {
+    background: #f8fafc;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.review-item h3 {
+    color: #1d4ed8;
+    margin-bottom: 12px;
+}
+
+.review-item p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.review-item .correct {
+    color: green;
+    font-weight: bold;
+}
+
+.review-item .wrong {
+    color: red;
+    font-weight: bold;
+}
+
+.review-item .unanswered {
+    color: #9333ea;
+    font-weight: bold;
+}
