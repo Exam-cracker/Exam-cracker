@@ -1,4 +1,4 @@
-let testQuestions = shuffleQuestions(questions);
+let testQuestions = [];
 let currentQuestion = 0;
 
 let userAnswers = new Array(questions.length).fill(null);
@@ -292,6 +292,8 @@ function startTimer() {
     }, 1000);
 }
 
+
+testQuestions = shuffleQuestions(questions);
 
 userAnswers = new Array(testQuestions.length).fill(null);
 
