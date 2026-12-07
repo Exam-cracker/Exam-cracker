@@ -324,3 +324,29 @@ button.onclick = function() {
         questionButtonsElement.appendChild(button);
     }
 }
+document.getElementById("historyButton").onclick = function () {
+
+    let history = JSON.parse(localStorage.getItem("testHistory")) || [];
+
+    let historyList = document.getElementById("historyList");
+
+    document.getElementById("historySection").style.display = "block";
+
+    if (history.length === 0) {
+        historyList.innerHTML = "<p>No Test History Found!</p>";
+        return;
+    }
+
+    historyList.innerHTML = history.map((test, index) => `
+        <div class="result-box">
+            <h3>Test ${index + 1}</h3>
+            <p>Date: ${test.date}</p>
+            <p>Correct: ${test.correct}</p>
+            <p>Wrong: ${test.wrong}</p>
+            <p>Unattempted: ${test.unattempted}</p>
+            <p>Marks: ${test.marks}</p>
+            <p>Percentage: ${test.percentage}%</p>
+            <p>Status: ${test.status}</p>
+        </div>
+    `).join("");
+};
