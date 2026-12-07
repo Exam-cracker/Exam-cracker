@@ -1,4 +1,4 @@
-
+let testQuestions = shuffleQuestions(questions);
 let currentQuestion = 0;
 
 let userAnswers = new Array(questions.length).fill(null);
@@ -51,7 +51,7 @@ function shuffleQuestions(array) {
 }
 function showQuestion() {
 
-    const q = questions[currentQuestion];
+    const q = testQuestions[currentQuestion];
 
     questionElement.textContent =
         q.question;
@@ -92,7 +92,7 @@ function showQuestion() {
     }
 
 
-    if (currentQuestion === questions.length - 1) {
+   if (currentQuestion === testQuestions.length - 1) {
         nextButton.style.display = "none";
     } else {
         nextButton.style.display = "inline-block";
@@ -103,7 +103,7 @@ createQuestionButtons();
 
 nextButton.onclick = function() {
 
-    if (currentQuestion < questions.length - 1) {
+    if (currentQuestion < testQuestions.length - 1) {
 
         currentQuestion++;
 
