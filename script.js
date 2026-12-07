@@ -142,13 +142,13 @@ if (navigationPanel) {
     let wrong = 0;
     let unattempted = 0;
 
-    for (let i = 0; i < questions.length; i++) {
+    for (let i = 0; i < testQuestions.length; i++) {
 
         if (userAnswers[i] === null) {
 
             unattempted++;
 
-        } else if (userAnswers[i] === questions[i].answer) {
+        } else if (userAnswers[i] === testQuestions[i].answer) {
 
             correct++;
 
@@ -171,7 +171,7 @@ if (navigationPanel) {
     }
 
 
-let percentage = (marks / questions.length) * 100;
+let percentage = (marks / testQuestions.length) * 100;
 
 let status = percentage >= 40 ? "PASS" : "FAIL";
 // Save Performance History
@@ -214,7 +214,7 @@ document.querySelector(".navigation-panel").style.display = "none";
 
             <p>Unattempted: ${unattempted}</p>
 
-            <p>Marks: ${marks.toFixed(2)} / ${questions.length}</p>
+            <p>Marks: ${marks.toFixed(2)} / ${testQuestions.length}</p>
 
         </div>
 
@@ -232,7 +232,7 @@ document.querySelector(".navigation-panel").style.display = "none";
     `;
 }
 
-resultElement.innerHTML += questions.map((q, index) => {
+resultElement.innerHTML += testQuestions.map((q, index) => {
 
     const selected = userAnswers[index];
     const isCorrect = selected === q.answer;
