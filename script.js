@@ -293,9 +293,7 @@ function startTimer() {
 }
 
 
-questions = shuffleQuestions(questions);
-
-userAnswers = [];
+userAnswers = new Array(testQuestions.length).fill(null);
 
 currentQuestion = 0;
 
@@ -307,7 +305,7 @@ function createQuestionButtons() {
 
     questionButtonsElement.innerHTML = "";
 
-    for (let i = 0; i < questions.length; i++) {
+    for (let i = 0; i < testQuestions.length; i++) {
 
         const button =
             document.createElement("button");
