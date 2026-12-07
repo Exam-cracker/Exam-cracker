@@ -160,7 +160,21 @@ if (navigationPanel) {
 let percentage = (marks / questions.length) * 100;
 
 let status = percentage >= 40 ? "PASS" : "FAIL";
+// Save Performance History
 
+let history = JSON.parse(localStorage.getItem("testHistory")) || [];
+
+history.push({
+    date: new Date().toLocaleString(),
+    correct: correct,
+    wrong: wrong,
+    unattempted: unattempted,
+    marks: marks.toFixed(2),
+    percentage: percentage.toFixed(2),
+    status: status
+});
+
+localStorage.setItem("testHistory", JSON.stringify(history));
     questionElement.textContent =
         "Test Completed!";
 
