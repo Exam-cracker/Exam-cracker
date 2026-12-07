@@ -293,6 +293,12 @@ function startTimer() {
 }
 
 
+questions = shuffleQuestions(questions);
+
+userAnswers = [];
+
+currentQuestion = 0;
+
 showQuestion();
 
 startTimer();
