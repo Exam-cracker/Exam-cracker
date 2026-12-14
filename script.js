@@ -16,7 +16,8 @@ const optionsElement =
 
 const questionNumberElement =
     document.getElementById("questionNumber");
-
+const markReviewButton =
+    document.getElementById("markReviewBtn");
 const previousButton =
     document.getElementById("previousBtn");
 
