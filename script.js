@@ -230,6 +230,7 @@ document.querySelector(".navigation-panel").style.display = "none";
     ${status}
 </h3>
     `;
+document.getElementById("restartBtn").style.display = "inline-block";
 }
 
 resultElement.innerHTML += testQuestions.map((q, index) => {
