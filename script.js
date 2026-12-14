@@ -1,6 +1,6 @@
 let testQuestions = [];
 let currentQuestion = 0;
-
+let markedForReview = [];
 let userAnswers = new Array(questions.length).fill(null);
 
 let time = 600;
