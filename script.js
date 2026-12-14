@@ -53,7 +53,14 @@ function shuffleQuestions(array) {
 function showQuestion() {
 
     const q = testQuestions[currentQuestion];
+if (markedForReview[currentQuestion]) {
 
+    markReviewButton.textContent = "Unmark Review";
+
+} else {
+
+    markReviewButton.textContent = "Mark for Review";
+}
     questionElement.textContent =
         q.question;
 
