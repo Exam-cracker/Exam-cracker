@@ -371,3 +371,36 @@ document.getElementById("historyButton").onclick = function () {
         </div>
     `).join("");
 };
+function startNewTest() {
+
+    clearInterval(timerInterval);
+
+    time = 600;
+
+    timerElement.textContent = "10:00";
+
+    testQuestions = shuffleQuestions(questions);
+
+    userAnswers = new Array(testQuestions.length).fill(null);
+
+    currentQuestion = 0;
+
+    resultElement.innerHTML = "";
+
+    document.getElementById("restartBtn").style.display = "none";
+
+    document.querySelector(".navigation-panel").style.display = "block";
+
+    previousButton.style.display = "inline-block";
+
+    nextButton.style.display = "inline-block";
+
+    submitButton.style.display = "inline-block";
+
+    showQuestion();
+
+    createQuestionButtons();
+
+    startTimer();
+}
+document.getElementById("restartBtn").onclick = startNewTest;
