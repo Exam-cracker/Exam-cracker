@@ -346,6 +346,23 @@ button.onclick = function() {
         questionButtonsElement.appendChild(button);
     }
 }
+markReviewButton.onclick = function() {
+
+    if (markedForReview[currentQuestion]) {
+
+        markedForReview[currentQuestion] = false;
+
+        markReviewButton.textContent = "Mark for Review";
+
+    } else {
+
+        markedForReview[currentQuestion] = true;
+
+        markReviewButton.textContent = "Unmark Review";
+    }
+
+    createQuestionButtons();
+};
 document.getElementById("historyButton").onclick = function () {
 
     let history = JSON.parse(localStorage.getItem("testHistory")) || [];
