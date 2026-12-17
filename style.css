@@ -280,7 +280,12 @@ button:hover {
     font-weight: bold;
 }
 .question-btn.marked-review {
-    background-color: orange;
-    color: white;
+    background-color: orange !important;
+    color: white !important;
     border: 2px solid darkorange;
+}
+
+.question-btn.marked-review.current {
+    background-color: orange !important;
+    border: 3px solid darkorange;
 }
