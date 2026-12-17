@@ -305,7 +305,7 @@ function startTimer() {
 testQuestions = shuffleQuestions(questions);
 
 userAnswers = new Array(testQuestions.length).fill(null);
-
+markedForReview = new Array(testQuestions.length).fill(false);
 currentQuestion = 0;
 
 showQuestion();
