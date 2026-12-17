@@ -332,7 +332,9 @@ function createQuestionButtons() {
 
             button.classList.add("answered");
         }
-
+if (markedForReview[i]) {
+    button.classList.add("marked-review");
+}
 
         // Current question
 
